@@ -15,3 +15,7 @@ Follow the prompts to install Dymodz, including setting up user accounts and con
 Once the installation is complete, disconnect the external hard drive or USB and restart your computer.
 
 Now all that's left to do is enjoy Dymodz :)
+
+## תנאי שימוש ופרטיות | Terms and Privacy
+
+[תנאי שימוש | Terms of Use](TERMS.md) · [מדיניות פרטיות | Privacy Policy](PRIVACY.md)
